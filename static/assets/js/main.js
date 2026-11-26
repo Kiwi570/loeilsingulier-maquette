@@ -258,38 +258,34 @@
     });
   });
 
-  /* ---------- Ouverture : le cachet rouge se brise, l'enveloppe s'ouvre ---------- */
+  /* ---------- Ouverture : le cachet au monogramme se soulève, l'enveloppe s'ouvre (il ne se brise pas) ---------- */
   function runLoader(done) {
     const el = $('.loader');
     if (!el) return done();
     if (calm || !hasG) { el.remove(); return done(); }
     const short = store.sget('os-seen') === '1'; store.sset('os-seen', '1');
-    const seal = $('.seal', el), l = $('.seal__l', el), r = $('.seal__r', el), crack = $('.seal__crack', el), flap = $('.loader__flap', el), word = $('.loader__word', el), pkg = $('.loader__pkg', el);
+    const seal = $('.seal', el), flap = $('.loader__flap', el), word = $('.loader__word', el), pkg = $('.loader__pkg', el);
     const tl = G.timeline({ onComplete: () => el.remove() });
     const skip = () => { if (tl.progress() < 1) tl.timeScale(3); };
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(ev => window.addEventListener(ev, skip, { once: true, passive: true }));
     if (short) {
-      tl.from(seal, { scale: 1.2, opacity: 0, duration: 0.3, ease: 'power2.out' })
-        .to([seal, word], { opacity: 0, duration: 0.2 }, '+=0.1')
+      tl.from(seal, { scale: 1.15, opacity: 0, duration: 0.3, ease: 'power2.out' })
+        .to([seal, word], { opacity: 0, y: -10, duration: 0.25 }, '+=0.1')
         .to(pkg, { yPercent: 100, duration: 0.7, ease: 'power3.inOut' }, '-=0.05')
         .add(done, '-=0.5');
       return;
     }
     tl.from(word, { opacity: 0, y: 12, duration: 0.6, ease: 'power2.out' }, 0.1)
-      .from(seal, { scale: 1.5, opacity: 0, rotation: -14, duration: 0.6, ease: 'back.out(1.6)' }, 0.1)
-      .fromTo(crack, { strokeDasharray: 120, strokeDashoffset: 120 }, { strokeDashoffset: 0, duration: 0.28, ease: 'power2.in' }, 0.74)
-      .to(crack, { attr: { 'stroke-opacity': 1 }, duration: 0.12 }, 0.78)
-      .set($('.seal__whole', el), { opacity: 0 }, 0.8)
-      .to(crack, { opacity: 0, duration: 0.15 }, 1.0)
-      .to(l, { rotation: -38, x: -46, y: 460, svgOrigin: '0 40', duration: 0.8, ease: 'power2.in' }, 1.0)
-      .to(r, { rotation: 34, x: 40, y: 480, svgOrigin: '0 40', duration: 0.84, ease: 'power2.in' }, 1.03)
-      .to(word, { opacity: 0, y: -8, duration: 0.35 }, 1.0)
-      .to(flap, { scaleY: -1, transformOrigin: '50% 0%', duration: 0.8, ease: 'power3.inOut' }, 1.05)
-      .to(flap, { '--shade': 0.5, duration: 0.4, ease: 'power1.in' }, 1.05)
-      .to(flap, { '--shade': 0, duration: 0.4, ease: 'power1.out' }, 1.45)
-      .set(flap, { autoAlpha: 0 }, 1.86)
-      .to(pkg, { yPercent: 100, duration: 1, ease: 'power3.inOut' }, 1.8)
-      .add(done, 1.95);
+      .from(seal, { scale: 1.4, opacity: 0, rotation: -10, duration: 0.7, ease: 'back.out(1.6)' }, 0.1)
+      .to(seal, { y: -18, scale: 1.06, duration: 0.45, ease: 'power2.out' }, 0.95)
+      .to(seal, { opacity: 0, y: -40, duration: 0.35, ease: 'power2.in' }, 1.3)
+      .to(word, { opacity: 0, y: -8, duration: 0.35 }, 1.1)
+      .to(flap, { scaleY: -1, transformOrigin: '50% 0%', duration: 0.8, ease: 'power3.inOut' }, 1.35)
+      .to(flap, { '--shade': 0.5, duration: 0.4, ease: 'power1.in' }, 1.35)
+      .to(flap, { '--shade': 0, duration: 0.4, ease: 'power1.out' }, 1.75)
+      .set(flap, { autoAlpha: 0 }, 2.16)
+      .to(pkg, { yPercent: 100, duration: 1, ease: 'power3.inOut' }, 2.1)
+      .add(done, 2.25);
   }
 
   /* ---------- Révélations ---------- */
@@ -316,22 +312,38 @@
   /* ---------- Accueil ---------- */
   function heroIn() {
     const hero = $('.hero'); if (!hero || calm || !hasG) return;
-    const lines = $$('.hero h1 .ln').filter(x => x.offsetParent);
-    G.timeline()
-      .from(lines, { yPercent: 60, opacity: 0, duration: 1.3, ease: 'expo.out', stagger: 0.14 }, 0.05)
-      .from('.hero .label, .hero__sub, .hero__cta', { y: 20, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.08 }, 0.35)
-      .from('.hero__ph', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.inOut' }, 0)
-      .from('.hero__eye', { opacity: 0, scale: 0.9, duration: 1.2, ease: 'power2.out' }, 0.8);
+    const lines = $$('.hero h1 .ln').filter(x => x.getClientRects().length);
+    const tl = G.timeline();
+    if (lines.length) tl.from(lines, { yPercent: 60, opacity: 0, duration: 1.3, ease: 'expo.out', stagger: 0.14 }, 0.05);
+    tl.from($$('.hero .label, .hero__sub, .hero__cta').filter(x => x.getClientRects().length), { y: 20, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.08 }, 0.35)
+      .from('.hero__ph', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.inOut' }, 0);
     G.to('.hero__ph img', { yPercent: 8, scale: 1.06, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
   }
   function hscroll() {
     $$('[data-hs]').forEach(hs => {
-      const track = $('.hs__track', hs), sec = hs.closest('.hs-sec') || hs;
-      if (calm || !hasG || !desk) { hs.classList.add('is-native'); hs.tabIndex = 0; hs.setAttribute('role', 'region'); hs.setAttribute('aria-label', L('Galerie, défilement horizontal', 'Gallery, horizontal scroll')); return; }
-      sec.classList.add('is-pin');
-      sec.style.setProperty('--hs-head', ($('.hs__head', sec)?.offsetHeight || 160) + 140 + 'px');
-      const dist = () => Math.max(0, track.scrollWidth - innerWidth);
-      G.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: sec, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true } });
+      hs.classList.add('is-native');
+      const items = $$('.hs__item', hs), sec = hs.closest('section') || document;
+      const prev = $('[data-hs-prev]', sec), next = $('[data-hs-next]', sec), count = $('[data-hs-count]', sec);
+      const step = () => (items[1] ? items[1].offsetLeft - items[0].offsetLeft : hs.clientWidth * 0.8);
+      const idx = () => Math.round(hs.scrollLeft / Math.max(1, step()));
+      const go = dir => hs.scrollBy({ left: dir * step(), behavior: calm ? 'auto' : 'smooth' });
+      const upd = () => {
+        const max = hs.scrollWidth - hs.clientWidth - 2;
+        if (prev) prev.disabled = hs.scrollLeft <= 2;
+        if (next) next.disabled = hs.scrollLeft >= max;
+        if (count) count.textContent = `${Math.min(items.length, idx() + 1)} / ${items.length}`;
+      };
+      prev && prev.addEventListener('click', () => go(-1));
+      next && next.addEventListener('click', () => go(1));
+      hs.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+      hs.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+      // glisser à la souris (le doigt et le pavé tactile fonctionnent nativement)
+      let down = null, moved = false;
+      hs.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = { x: e.clientX, l: hs.scrollLeft }; moved = false; hs.classList.add('is-drag'); });
+      window.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - down.x; if (Math.abs(dx) > 4) moved = true; hs.scrollLeft = down.l - dx; });
+      window.addEventListener('pointerup', () => { if (!down) return; down = null; hs.classList.remove('is-drag'); });
+      hs.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+      upd(); window.addEventListener('resize', upd);
     });
   }
 
@@ -526,6 +538,24 @@
     }
   });
 
+  /* ---------- Lecteur Spotify : chargé seulement au clic (aucun appel à Spotify avant) ---------- */
+  safe('spotify', () => {
+    $$('[data-spotify]').forEach(box => {
+      const b = $('[data-spotify-load]', box); if (!b) return;
+      b.addEventListener('click', () => {
+        if (Sound.on) Sound.stop(); // une seule source sonore à la fois
+        const f = document.createElement('iframe');
+        f.src = `https://open.spotify.com/embed/playlist/${encodeURIComponent(box.dataset.spotify)}?utm_source=generator`;
+        f.title = L(box.dataset.titleFr, box.dataset.titleEn);
+        f.width = '100%'; f.height = '452'; f.loading = 'lazy';
+        f.setAttribute('allow', 'clipboard-write; encrypted-media; fullscreen; picture-in-picture');
+        f.setAttribute('frameborder', '0');
+        box.innerHTML = ''; box.appendChild(f); box.classList.add('is-loaded');
+        f.focus();
+      });
+    });
+  });
+
   /* ---------- Écoute : lien provisoire seulement hors du domaine définitif ---------- */
   safe('listen', () => {
     if (!/(^|\.)loeilsingulier\.com$/i.test(location.hostname)) return;
@@ -623,7 +653,7 @@
     };
     window.__osBrief = () => collect(); // aide aux tests : lit les valeurs sans rien envoyer
     function render() {
-      sent.innerHTML = `<div class="env-anim" aria-hidden="true"><svg viewBox="0 0 320 200" width="100%"><rect x="10" y="40" width="300" height="150" fill="#1D1A1C"/><path class="ea-card" d="M40 60h240v110H40z" fill="#FBF8F2"/><path d="M10 190L160 100 310 190" fill="#262124"/><path class="ea-flap" d="M10 40L160 130 310 40z" fill="#2A2628"/><g class="ea-seal" transform="translate(160 128)"><circle r="20" fill="#9E0D1A"/><text y="7" text-anchor="middle" font-family="OS Bodoni Display, Didot, serif" font-style="italic" font-size="20" fill="#F3ECE0">œ</text></g></svg></div>
+      sent.innerHTML = `<div class="env-anim" aria-hidden="true"><svg viewBox="0 0 320 200" width="100%"><rect x="10" y="40" width="300" height="150" fill="#1D1A1C"/><path class="ea-card" d="M40 60h240v110H40z" fill="#FBF8F2"/><path d="M10 190L160 100 310 190" fill="#262124"/><path class="ea-flap" d="M10 40L160 130 310 40z" fill="#2A2628"/><g class="ea-seal" transform="translate(160 128)"><circle r="22" fill="#FBF8F2"/><image href="/img/brand/monogramme-512.webp" x="-21" y="-21" width="42" height="42"/></g></svg></div>
 <h2 class="h3">${L('Votre carton-réponse est prêt', 'Your reply card is ready')}</h2>
 <p class="small"><b class="demo-tag">${L('Démonstration', 'Demo')}</b> ${L('Rien n’a été envoyé. Pour transmettre votre demande à Eléna Déliot, ouvrez l’e-mail prérempli ci-dessous dans votre messagerie, ou appelez le +33 (0)6 15 79 76 57.', 'Nothing has been sent. To pass your request on to Eléna Déliot, open the pre-filled email below in your mail app, or call +33 (0)6 15 79 76 57.')}</p>
 <dl class="recap">${rows(data).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>

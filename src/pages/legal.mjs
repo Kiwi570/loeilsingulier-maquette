@@ -1,5 +1,5 @@
 // Mentions légales, confidentialité et page 404.
-import { t, label, btn, eye, CONTACT } from '../site.mjs';
+import { t, label, btn, eye, CONTACT, photoCredits } from '../site.mjs';
 
 const todo = (fr, en) => `<span class="todo">${t(fr, en)}</span>`;
 const row = (fr, en, dd) => `<dt>${t(fr, en)}</dt><dd>${dd}</dd>`;
@@ -32,11 +32,13 @@ ${row('Société', 'Company', 'Vercel Inc.')}
 ${row('Adresse', 'Address', `440 N Barranca Ave #4133, Covina, CA 91723, ${t('États-Unis', 'USA')} ${todo('À vérifier à la mise en ligne', 'Check at launch')}`)}
 </dl></section>
 <section id="credits"><h2 class="h3">${t('Crédits', 'Credits')}</h2><dl>
-${row('Photographies et réalisations graphiques', 'Photography and graphic work', `© l’œil singulier ${todo('Noms des photographes à compléter', 'Photographer names to be added')}`)}
+${row('Photographies', 'Photography', 'Dean Dorat, Olivier Seignette, David Lefranc')}
+${row('Réalisations graphiques', 'Graphic work', '© l’œil singulier')}
 ${row('Illustration de la sélection festive', 'Party selection artwork', 'Dean Dorat (deandorat.co.uk)')}
 ${row('Mix de la sélection festive', 'Party selection mix', t('avec l’aide de Patrick Clark', 'with help from Patrick Clark'))}
 ${row('Typographies', 'Typefaces', 'Bodoni Moda, Hanken Grotesk (SIL Open Font License)')}
-</dl></section>
+</dl>
+${photoCredits()}</section>
 <section id="confidentialite"><h2 class="h3">${t('Confidentialité', 'Privacy')}</h2>
 <p>${t('Les informations saisies dans le carton-réponse (prénom, nom, société, téléphone, e-mail, message et détails du projet, dont le budget indicatif) servent uniquement à répondre à votre demande et à préparer une proposition. Dans cette maquette, elles ne quittent pas votre navigateur : seul l’e-mail que vous choisissez d’envoyer depuis votre messagerie les transmet.', 'Information entered in the reply card (first name, last name, company, phone, email, message and project details, including the indicative budget) is used only to answer your request and prepare a proposal. In this mock-up it never leaves your browser: only the email you choose to send from your own mail app transmits it.')}</p>
 <dl>
@@ -47,7 +49,7 @@ ${row('Durée de conservation', 'Retention period', `${t('3 ans à compter du de
 ${row('Vos droits', 'Your rights', `${t('Accès, rectification, effacement, limitation, opposition et portabilité, en écrivant à ', 'Access, rectification, erasure, restriction, objection and portability, by writing to ')}${CONTACT.mail}. ${t('Vous pouvez aussi saisir la CNIL (cnil.fr).', 'You may also contact the CNIL (cnil.fr).')}`)}
 </dl></section>
 <section id="cookies"><h2 class="h3">${t('Préférences et cookies', 'Preferences and cookies')}</h2>
-<p>${t('Ce site n’utilise aucun cookie publicitaire ni de mesure d’audience. Il mémorise seulement dans votre navigateur vos choix de langue et de mode calme.', 'This site uses no advertising or analytics cookies. It only remembers your language and calm-mode choices in your browser.')}</p>
+<p>${t('Ce site n’utilise aucun cookie publicitaire ni de mesure d’audience. Il mémorise seulement dans votre navigateur vos choix de langue et de réduction des animations. Les lecteurs Spotify des pages de playlists ne sont chargés que si vous le demandez ; Spotify peut alors déposer ses propres cookies, régis par sa politique de confidentialité.', 'This site uses no advertising or analytics cookies. It only remembers your language and reduced-motion choices in your browser. The Spotify players on the playlist pages load only when you ask for them; Spotify may then set its own cookies, governed by its privacy policy.')}</p>
 </section>
 </div></div></section>`
 };

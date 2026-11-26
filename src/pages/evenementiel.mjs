@@ -28,7 +28,7 @@ ${label('Événementiel · Expertise', 'Events · Expertise')}
 ${tb('p', 'Nous connaissons de l’intérieur les exigences des cabinets d’avocats internationaux et des grandes organisations : la discrétion, le sens du protocole, la réactivité et le respect des budgets comme des engagements.', 'We have an insider’s understanding of the demands of international law firms and major organisations: discretion, protocol, responsiveness and careful stewardship of budgets and commitments.', 'lead')}
 <div class="btn-row">${btn('/contact', 'Nous confier votre projet', 'Tell us about your event', 'btn--red')}</div>
 </div>
-<div class="pgh__media">${fig('rotonde-coupole', { ratio: '4 / 5', sizes: '(min-width: 900px) 40vw, 100vw', eager: true, reveal: false, focal: '50% 40%' })}</div>
+<div class="pgh__media">${fig('colonnade-lanternes', { cls: 'ph--square', sizes: '(min-width: 900px) 36vw, 100vw', eager: true, reveal: false })}</div>
 </div></section>
 
 <section class="sec s-cream" aria-labelledby="exp-t"><div class="wrap split">
@@ -47,12 +47,6 @@ ${paras(['Cocktails clients, dîners de prestige, conférences ou célébrations
 ${label('Notre rôle', 'Our role')}
 <h2 class="h2" id="role-t" data-press>${t('Une agence qui comprend <em>votre univers</em>', 'An agency that understands <em>your world</em>')}</h2>
 ${paras(['Développer des relations, remercier des clients, réunir des équipes ou célébrer une étape importante : nous savons qu’un événement professionnel répond toujours à un objectif précis.', 'Notre expérience des cabinets d’avocats internationaux et des structures de conseil nous permet d’en comprendre les circuits de décision, les impératifs de confidentialité et les niveaux d’exigence. Nous traduisons ces enjeux en solutions concrètes, adaptées à votre culture et à votre image.', 'Une agence indépendante et franco-britannique, où chaque projet est unique et chaque client bénéficie d’une attention toute particulière.'], ['Strengthening relationships, thanking clients, bringing teams together or marking a milestone: we know every corporate event serves a clear purpose.', 'Our experience working with international law firms, consultancies, banks and financial institutions gives us a thorough understanding of their decision-making processes, confidentiality requirements and exacting standards. We translate this understanding into tailored solutions that reflect your organisation’s culture, values and reputation.', 'An independent Franco-British boutique agency, where every project is unique and every client receives genuinely personal attention.'], 'prose')}
-<ul class="purposes">
-<li><a href="/contact#relations">${t('Développer des relations', 'Strengthening relationships')}</a></li>
-<li><a href="/contact#clients">${t('Remercier des clients', 'Thanking clients')}</a></li>
-<li><a href="/contact#equipes">${t('Réunir des équipes', 'Bringing teams together')}</a></li>
-<li><a href="/contact#etape">${t('Célébrer une étape importante', 'Marking a milestone')}</a></li>
-</ul>
 </div>
 </div></section>
 

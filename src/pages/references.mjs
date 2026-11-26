@@ -8,7 +8,7 @@ export const REFS = {
   management: ['AlixPartners', 'A.T. Kearney'],
   divers: ['AG2R La Mondiale', 'Barbanel', 'D-Edge', 'Laboratoires Décléor', 'Mission Foods Europe', 'Promedif', 'Procos']
 };
-const SECTORS = [['droit', 'Droit', 'Law'], ['education', 'Éducation', 'Education'], ['finance', 'Finance', 'Finance'], ['management', 'Management', 'Management'], ['divers', 'Divers', 'Other sectors']];
+const SECTORS = [['droit', 'Droit', 'Law'], ['education', 'Éducation', 'Education'], ['finance', 'Finance', 'Finance'], ['management', 'Management', 'Management'], ['divers', 'Autres secteurs', 'Other sectors']];
 const TOTAL = Object.values(REFS).flat().length;
 if (TOTAL !== 35) throw new Error('La liste des références doit compter 35 noms, elle en compte ' + TOTAL);
 
@@ -29,7 +29,7 @@ const tabs = [['tout', 'Toutes', 'All', TOTAL], ...SECTORS.map(([k, fr, en]) => 
 export default {
   slug: 'references',
   title: { fr: 'Références · l’œil singulier', en: 'Clients · l’œil singulier' },
-  desc: { fr: 'De belles collaborations : 35 références parmi les cabinets d’avocats internationaux, l’éducation, la finance, le conseil et l’entreprise.', en: 'Rewarding collaborations: 35 clients across international law firms, education, finance, consultancy and business.' },
+  desc: { fr: 'De belles collaborations : cabinets d’avocats internationaux, éducation, finance, conseil et entreprises.', en: 'Rewarding collaborations: international law firms, education, finance, consultancy and business.' },
   body: `
 <section class="pgh s-ink"><div class="wrap pgh__grid">
 <div class="pgh__txt">
@@ -37,16 +37,15 @@ ${label('Références', 'Clients')}
 <h1 class="h1" data-press>${t('De belles <em>collaborations</em>', 'Rewarding <em>collaborations</em>')}</h1>
 ${paras(['Au fil des années, nous avons eu le plaisir d’accompagner des cabinets d’avocats internationaux, des sociétés de conseil et des entreprises dans leurs événements professionnels.', 'Chaque collaboration est avant tout une histoire de confiance, d’écoute et d’attention aux détails.'], ['Over the years, we’ve had the pleasure of working with international law firms, consultancies and businesses on their corporate events.', 'Every collaboration begins with trust, understanding and a shared appreciation of the details that matter.'], 'prose lead-prose')}
 </div>
-<div class="pgh__count" aria-hidden="true"><span class="num">${TOTAL}</span>${t('références', 'clients')}</div>
 </div></section>
 
 <section class="sec s-cream" aria-labelledby="list-t"><div class="wrap">
 <h2 class="sr-only" id="list-t">${t('Liste des références par secteur', 'Clients by sector')}</h2>
 <div class="tabs" role="tablist" aria-label="Secteurs" data-aria-en="Sectors" data-tabs>
-${tabs.map(([k, fr, en, n], i) => `<button type="button" role="tab" id="tab-${k}" aria-controls="panel-${k}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${t(fr, en)} <span class="num">${n}</span></button>`).join('')}
+${tabs.map(([k, fr, en, n], i) => `<button type="button" role="tab" id="tab-${k}" aria-controls="panel-${k}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${t(fr, en)}</button>`).join('')}
 </div>
 <div class="tabpanel" id="panel-tout" role="tabpanel" aria-labelledby="tab-tout" tabindex="0">
-<div class="guests">${SECTORS.map(([k, fr, en]) => `<div class="guests__col"><h3 class="guests__h">${t(fr, en)} <span class="num">${REFS[k].length}</span></h3><ul>${REFS[k].map(n => `<li data-ink>${n}</li>`).join('')}</ul></div>`).join('')}</div>
+<div class="guests">${SECTORS.map(([k, fr, en]) => `<div class="guests__col"><h3 class="guests__h">${t(fr, en)}</h3><ul>${REFS[k].map(n => `<li data-ink>${n}</li>`).join('')}</ul></div>`).join('')}</div>
 </div>
 ${SECTORS.map(([k, fr, en]) => `<div class="tabpanel" id="panel-${k}" role="tabpanel" aria-labelledby="tab-${k}" tabindex="0" hidden><ul class="guests guests--one">${REFS[k].map(n => `<li data-ink>${n}</li>`).join('')}</ul></div>`).join('')}
 </div></section>

@@ -54,8 +54,28 @@ ok(!/quatre questions|Four questions/i.test(Object.values(html).join('')), 'text
 ok(/data-alias="affaires"/.test(ct) && /data-alias="contrat"/.test(ct) && /data-alias="anniversaire"/.test(ct), 'anciens liens profonds du contact conservés');
 ok(/Démonstration/.test(ct) && !/a bien été envoyé|has been sent successfully/i.test(ct + js), 'mode démonstration honnête, aucun faux succès');
 ok(page('playlist.html').includes('Dean Dorat') && page('playlist.html').includes('Patrick Clark'), 'crédits de la sélection festive');
-ok((html['playlistparis.html'].match(/<li><span class="tracks__n/g) || []).length === 22, '22 titres Paris');
-ok((html['playlist.html'].match(/<li><span class="tracks__n/g) || []).length === 12, '12 titres festifs');
+// playlists Spotify fournies le 22 novembre 2026 : /playlist -> Velvet Hour, /playlistparis -> Paris
+ok(/data-spotify="5aeasif66fSaWfNABPdNcv"/.test(html['playlist.html']) && /open\.spotify\.com\/playlist\/5aeasif66fSaWfNABPdNcv/.test(html['playlist.html']), '/playlist : playlist Spotify Velvet Hour');
+ok(/data-spotify="0w5fDkNA8cugEcLrWGB8LN"/.test(html['playlistparis.html']) && /open\.spotify\.com\/playlist\/0w5fDkNA8cugEcLrWGB8LN/.test(html['playlistparis.html']), '/playlistparis : playlist Spotify Paris');
+ok(!/<iframe/.test(Object.values(html).join('')), 'aucun lecteur tiers chargé sans clic (pas d’iframe dans le HTML)');
+ok(!/www\.loeilsingulier\.com\/playlist/.test(Object.values(html).join('')), 'liens vers l’ancien site remplacés');
+// retours du 22 novembre 2026
+ok(!/data-copy|>Copier<|>Copy</.test(Object.values(html).join('')), 'boutons « Copier » retirés');
+ok(!css.split(/@font-face[^}]*\}/).join('').includes('font-style: italic'), 'aucune italique hors définition des polices');
+ok(/--red: #BD0B1C/.test(css) && !/#A3111C|#6B0B14|#DA3340/.test(css), 'rouge du logo #BD0B1C');
+ok(/Autres secteurs/.test(refs) && !/>Divers</.test(refs) && !/pgh__count/.test(refs), 'Références : « Autres secteurs », sans le chiffre 35');
+ok(!/35 références|35 clients|All 35|Les 35/.test(Object.values(html).join('')), 'chiffre 35 retiré');
+ok(/800/.test(page('index.html')) && /800\+? ?événements|plus de 800/.test(page('index.html')) && /30 ans d’expérience|30 ans d'expérience/.test(page('index.html').replace('30 ans d’expérience', '30 ans d’expérience')), 'chiffres clés 800 / 30 ans sur l’accueil');
+ok(/Dean Dorat, Olivier Seignette et David Lefranc/.test(page('galerie.html')) && /Nous remercions chaleureusement les photographes/.test(page('mentions-legales.html')), 'crédits photographiques');
+ok(!/flip-sec|data-flipbook/.test(html['design-graphique.html']), 'bandeau « Invitation découpe » retiré');
+ok(!/class="purposes"/.test(html['evenementiel.html']), 'boutons de « Notre rôle » retirés');
+ok(!/data-eye|hero__eye/.test(html['index.html']) && /class="ph sig__ph circle"/.test(html['index.html']), 'Accueil : sans œil, photo en cercle');
+ok(/salle-ovale-\d+\.webp/.test((html['index.html'].match(/<figure class="ph hero__ph"[\s\S]*?<\/figure>/) || [''])[0]), 'Accueil : photo de la BNF en ouverture');
+ok(!/cocktails-fleurs/.test((html['index.html'].match(/class="sec s-cream philo"[\s\S]*?<\/section>/) || [''])[0]), '« L’art de recevoir » : une seule photo');
+ok(/colonnade-lanternes/.test((html['evenementiel.html'].match(/<section class="pgh[\s\S]*?<\/section>/) || [''])[0]), 'Événementiel : photo de Toulouse');
+ok(!/bio__img|bio__n/.test(html['agence.html']), 'À propos : sans photos ni numéros');
+ok(/monogramme-512\.webp/.test(html['index.html']) && !/seal__crack|seal__half/.test(html['index.html']), 'cachet entier au monogramme du logo');
+ok(!/class="tool js-calm"/.test(html['index.html']) && /ftr__calm js-calm/.test(html['index.html']), 'réduction des animations déplacée en pied de page');
 ok(!/Lien d’écoute de la playlist à fournir|Listening link to be provided/.test(Object.values(html).join('')), 'anciens emplacements « lien d’écoute à fournir » remplacés');
 ok(!/autoplay/i.test(Object.values(html).join('')), 'aucune lecture automatique');
 ok(/Inspirations/.test(page('journal.html')) && !/class="jcard"/.test(html['journal.html']), 'journal : état vide, aucun article inventé');

@@ -91,10 +91,16 @@ ${tb('p', 'Un cocktail, un dîner, une réception ou une idée encore à invente
 <span class="rsvp__rs" aria-hidden="true">R.S.V.P.</span>
 <div class="rsvp__line"><span class="k">${t('Avec', 'With')}</span>Eléna Déliot</div>
 <div class="rsvp__line"><span class="k">${t('Où', 'Where')}</span>Paris · London</div>
-<div class="copy-row"><a class="sel num" href="tel:${CONTACT.tel}">${CONTACT.telLabel}</a><button class="copy" type="button" data-copy="${CONTACT.tel}">${t('Copier', 'Copy')}</button></div>
-<div class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a><button class="copy" type="button" data-copy="${CONTACT.mail}">${t('Copier', 'Copy')}</button></div>
+<div class="copy-row"><a class="sel num" href="tel:${CONTACT.tel}">${CONTACT.telLabel}</a></div>
+<div class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a></div>
 </div>
 </div></section>`;
+
+/* ---------- Horloges alignées, adresses juste en dessous (retour du 22 novembre) ---------- */
+export const clocks = () => `<div class="clocks">
+<div class="clock"><span class="clock__c">Paris</span><span class="clock__t num" data-clock="Europe/Paris">--:--</span><address class="clock__a">1 passage Rauch<br>75011 Paris</address></div>
+<div class="clock"><span class="clock__c">London</span><span class="clock__t num" data-clock="Europe/London">--:--</span><address class="clock__a">264 Gloucester Terrace<br>London W2 6HU</address></div>
+</div>`;
 
 /* ---------- Carte Paris ⇄ Londres (rubrique 10) ---------- */
 export const mapSection = (id = 'map-t') => `
@@ -103,10 +109,7 @@ export const mapSection = (id = 'map-t') => `
 ${label('Paris ⇄ Londres', 'Paris ⇄ London')}
 <h2 class="h2" id="${id}" data-press>${t('Deux villes, deux cultures, <em>une même idée</em> du service et de l’élégance.', 'Two cities, two cultures, <em>one shared appreciation</em> of thoughtful service and effortless elegance.')}</h2>
 ${tb('p', 'De part et d’autre de la Manche, nous imaginons des événements avec la même curiosité, la même exigence et le même plaisir de recevoir.', 'On both sides of the Channel, we create events with the same curiosity, attention to detail and love of hospitality.', 'lead')}
-<div class="clocks">
-<div class="clock"><span class="clock__c">Paris</span><span class="clock__t num" data-clock="Europe/Paris">--:--</span><span class="clock__a">1 passage Rauch, 75011 Paris</span></div>
-<div class="clock"><span class="clock__c">${t('Londres', 'London')}</span><span class="clock__t num" data-clock="Europe/London">--:--</span><span class="clock__a">264 Gloucester Terrace, London W2 6HU</span></div>
-</div>
+${clocks()}
 <p class="small map-note" data-distance></p>
 </div>
 <div class="map" data-map>
@@ -120,6 +123,11 @@ ${tb('p', 'De part et d’autre de la Manche, nous imaginons des événements av
 </ul>
 </div>
 </div></section>`;
+
+export const photoCredits = () => `<div class="credits-photo">
+${tb('p', 'Nous remercions chaleureusement les photographes dont les regards et le talent illustrent l’univers de l’oeil singulier.', 'We warmly thank the photographers whose eye and talent bring the world of l’oeil singulier to life.', 'credits-photo__thanks')}
+<p class="credits-photo__names">${t('Crédits photographiques : Dean Dorat, Olivier Seignette et David Lefranc.', 'Photography credits: Dean Dorat, Olivier Seignette and David Lefranc.')}</p>
+</div>`;
 
 /* ---------- Page suivante ---------- */
 export const nextPage = (slug, fr, en, img) => `
@@ -181,7 +189,6 @@ ${pg.loader ? loaderMarkup() : ''}
 <nav class="nav" aria-label="Navigation principale" data-aria-en="Main navigation">${navLinks(pg.slug)}</nav>
 <div class="hdr__tools">
 <button class="tool lang-sw js-lang" type="button" aria-label="Langue : français. Passer en anglais" data-aria-en="Language: English. Switch to French"><b class="l-fr">FR</b><span class="l-en">FR</span><i aria-hidden="true">/</i><span class="l-fr">EN</span><b class="l-en">EN</b></button>
-<button class="tool js-calm" type="button" aria-pressed="false" title="Réduire les animations" data-title-en="Reduce motion"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8c2-3 4-3 6 0s4 3 6 0" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="t-txt">${t('Calme', 'Calm')}</span></button>
 <a class="btn btn--sm hdr__cta" href="/contact">${t('Confier un projet', 'Tell us about your event')}</a>
 <button class="tool burger js-burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="b-l" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 5h12M2 11h12" stroke="currentColor" stroke-width="1.3"/></svg><svg class="b-x" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.3"/></svg></button>
 </div></div><div class="hdr__progress" aria-hidden="true"></div></header>
@@ -199,14 +206,14 @@ ${pg.body}
 <div><h2 class="ftr__h">${t('Londres', 'London')}</h2><address>264 Gloucester Terrace<br>London W2 6HU<br>${t('Royaume-Uni', 'United Kingdom')}</address></div>
 <div><h2 class="ftr__h">Contact</h2><ul>
 <li class="copy-row"><a class="sel num" href="tel:${CONTACT.tel}">${CONTACT.telLabel}</a></li>
-<li class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a><button class="copy" type="button" data-copy="${CONTACT.mail}">${t('Copier', 'Copy')}</button></li>
+<li class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a></li>
 <li><a href="https://www.instagram.com/loeilsingulier/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/LOeilSingulier" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/in/elenadeliot/" target="_blank" rel="noopener">LinkedIn</a></li>
 </ul></div>
 <div><h2 class="ftr__h">${t('Le site', 'The site')}</h2><ul class="ftr__nav">${NAV.map(n => `<li><a href="${href(n.slug)}">${t(n.fr, n.en)}</a></li>`).join('')}</ul></div>
 </div>
 <div class="ftr__base">
 <span>© ${BRAND} · ${t('Événementiel & design graphique', 'Events & graphic design')} · SIRET 537 593 352 00017</span>
-<span><a href="/mentions-legales">${t('Mentions légales et confidentialité', 'Legal notice & privacy')}</a> · <a href="#contenu" data-top>${t('Retour en haut', 'Back to top')} ↑</a></span>
+<span><a href="/mentions-legales">${t('Mentions légales et confidentialité', 'Legal notice & privacy')}</a> · <button class="ftr__calm js-calm" type="button" aria-pressed="false">${t('Réduire les animations', 'Reduce motion')}</button> · <a href="#contenu" data-top>${t('Retour en haut', 'Back to top')} ↑</a></span>
 <span>${t('Maquette de travail, novembre 2026', 'Working mock-up, November 2026')}</span>
 </div>
 </div></footer>
@@ -222,11 +229,8 @@ ${pg.body}
 
 /* ---------- Ouverture : l'enveloppe noire, le cachet rouge ---------- */
 function loaderMarkup() {
+  // cachet entier (il ne se brise pas) : le monogramme du logo sur un disque de papier
   return `<div class="loader" aria-hidden="true"><div class="loader__pkg"><div class="loader__env"></div><div class="loader__side"></div><div class="loader__flap"></div>
-<div class="seal"><svg viewBox="-60 -60 120 120" aria-hidden="true" focusable="false"><defs>
-<clipPath id="sL"><path d="M-70-70H4L-6-34 6-10-8 12 5 33-4 70H-70Z"/></clipPath><clipPath id="sR"><path d="M70-70H4L-6-34 6-10-8 12 5 33-4 70H70Z"/></clipPath>
-<g id="sb"><path d="M0-52C12-54 22-46 33-41S52-24 51-11 56 13 47 26 34 49 20 51-3 56-16 51-41 44-48 30-57 9-52-6-47-34-34-43-12-50 0-52Z" fill="#9E0D1A"/><circle r="34" fill="none" stroke="#5E0710" stroke-width="3"/><circle r="30" fill="none" stroke="#F4EEE3" stroke-opacity=".5" stroke-width=".8"/><text y="13" text-anchor="middle" font-family="OS Bodoni Display, Bodoni Moda, Didot, serif" font-size="40" fill="#F4EEE3" font-style="italic">œ</text></g></defs>
-<use class="seal__whole" href="#sb"/><g class="seal__half seal__l" clip-path="url(#sL)"><use href="#sb"/></g><g class="seal__half seal__r" clip-path="url(#sR)"><use href="#sb"/></g>
-<path class="seal__crack" d="M4-52L-6-34 6-10-8 12 5 33-4 52" fill="none" stroke="#F4EEE3" stroke-width="1.2" stroke-opacity="0"/></svg></div></div>
+<div class="seal"><img src="/img/brand/monogramme-512.webp" width="512" height="512" alt=""></div></div>
 <div class="loader__word">${t(`${BRAND} vous invite`, `${BRAND} invites you`)}</div></div>`;
 }

@@ -1,9 +1,14 @@
 // Accueil : rubriques 01 Accueil, 02 Philosophie, 04 Signature, puis aperçus (prestations, galerie, références, carte, contact).
-import { t, tb, paras, label, btn, pic, fig, eye, rsvpBand, mapSection, nextPage, arrow } from '../site.mjs';
+import { t, tb, paras, label, btn, pic, fig, rsvpBand, mapSection, nextPage, arrow } from '../site.mjs';
 import { REFS } from './references.mjs';
 
 const galleryPreview = ['salle-voutee', 'longue-table', 'salon-lanternes', 'pianiste-bleu', 'rotonde-coupole', 'cocktails-fleurs', 'danseuses-lustre', 'salle-ovale'];
 const allRefs = Object.values(REFS).flat();
+// chiffres clés fournis par la cliente le 22 novembre 2026
+export const keyFigures = (cls = '') => `<div class="wrap"><dl class="figures${cls ? ' ' + cls : ''}">
+<div class="figure"><dt class="sr-only">${t('Événements', 'Events')}</dt><dd><span class="figure__n num">800<span class="figure__plus">+</span></span><span class="figure__l">${t('événements', 'events')}</span><span class="sr-only">${t(' (plus de 800)', ' (more than 800)')}</span></dd></div>
+<div class="figure"><dt class="sr-only">${t('Expérience', 'Experience')}</dt><dd><span class="figure__n num">30</span><span class="figure__l">${t('ans d’expérience', 'years of experience')}</span></dd></div>
+</dl></div>`;
 
 export default {
   slug: 'index', loader: true, bodyClass: 'is-home',
@@ -21,8 +26,7 @@ ${tb('p', 'L’art de recevoir, notre métier.', 'The art of hosting is our craf
 <div class="btn-row hero__cta">${btn('/contact', 'Nous confier votre projet', 'Tell us about your event', 'btn--red')}${btn('/galerie', 'Voir les événements', 'View our events', 'btn--ghost')}</div>
 </div>
 <div class="hero__media">
-<figure class="ph hero__ph" style="aspect-ratio:3 / 4">${pic('table-ambre', { sizes: '(min-width: 960px) 40vw, 100vw', eager: true })}</figure>
-<div class="hero__eye" data-eye>${eye()}</div>
+<figure class="ph hero__ph" style="aspect-ratio:1181 / 886">${pic('salle-ovale', { sizes: '(min-width: 960px) 44vw, 100vw', eager: true })}</figure>
 <p class="hero__since">${t('Depuis', 'Since')} <span class="num">2012</span></p>
 </div>
 </div>
@@ -42,12 +46,13 @@ ${paras(
   ['Our first-hand experience and knowledge of these demanding international environments means we understand their culture, expectations and priorities. We combine that insight with tailor-made hospitality, creativity and a genuinely personal approach. Events where exacting standards meet the pleasure of bringing people together.'], 'prose')}
 <a class="link-arrow" href="/evenementiel">${t('Événementiel', 'Events')} ${arrow}</a>
 </div>
-</div></section>
+</div>
+${keyFigures()}
+</section>
 
 <section class="sec s-cream philo" aria-labelledby="philo-t" style="padding-top:0"><div class="wrap philo__grid">
 <div class="philo__media">
-${fig('longue-table', { cls: 'philo__a', sizes: '(min-width: 900px) 30vw, 60vw' })}
-${fig('cocktails-fleurs', { cls: 'philo__b', sizes: '(min-width: 900px) 20vw, 40vw' })}
+${fig('longue-table', { cls: 'philo__a', sizes: '(min-width: 900px) 34vw, 90vw' })}
 </div>
 <div class="philo__txt">
 ${label('Philosophie', 'Philosophy')}
@@ -68,7 +73,7 @@ ${label('Notre signature', 'Our signature')}
 ${[['Des lieux qui racontent une histoire.', 'Venues with a story to tell.'], ['Une gastronomie qui éveille les sens.', 'Food that awakens the senses.'], ['Une musique qui accompagne l’instant.', 'Music that sets the mood.'], ['Une direction artistique qui relie l’ensemble.', 'Creative direction that brings it all together.']].map(([fr, en], i) => `<li><span class="num">0${i + 1}</span>${t(fr, en)}</li>`).join('')}
 </ul>
 <div class="sig__side">
-${fig('salon-lanternes', { cls: 'sig__ph cut-eye', ratio: '4 / 5', sizes: '(min-width: 900px) 32vw, 90vw' })}
+${fig('salon-lanternes', { cls: 'sig__ph circle', ratio: '1 / 1', sizes: '(min-width: 900px) 32vw, 90vw' })}
 ${paras(['Nous aimons les belles choses, mais surtout celles qui ont une âme, une personnalité, quelque chose à raconter. Entourés de partenaires talentueux, nous créons des expériences qui vous ressemblent, avec une attention particulière portée à l’harmonie de l’ensemble.'], ['We appreciate beautiful things, especially those with soul, character and a story of their own. Working with talented partners, we create experiences that reflect your identity, with a thoughtful eye for the harmony of the whole.'], 'prose')}
 </div>
 </div>
@@ -103,9 +108,14 @@ ${tb('p', 'Invitations, menus, programmes, signalétique, brochures et supports 
 <div class="wrap hs__head">
 <div>${label('Galerie', 'Gallery')}
 <h2 class="h2" id="ga-t" data-press>${t('Quelques belles histoires <em>en images.</em>', 'A few fine stories <em>in pictures.</em>')}</h2></div>
+<div class="hs__ctrl">
+<button type="button" class="hs__btn" data-hs-prev aria-label="Photo précédente" data-aria-en="Previous photo"><svg viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M22 5H2M6 1L2 5l4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+<span class="hs__count num" data-hs-count aria-live="polite"></span>
+<button type="button" class="hs__btn" data-hs-next aria-label="Photo suivante" data-aria-en="Next photo"><svg viewBox="0 0 22 10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
 ${btn('/galerie', 'Voir les événements', 'View our events', 'btn--ghost')}
 </div>
-<div class="hs" data-hs><div class="hs__track">
+</div>
+<div class="hs" data-hs tabindex="0" role="region" aria-labelledby="ga-t"><div class="hs__track">
 ${galleryPreview.map((id, i) => `<div class="hs__item">${fig(id, { ratio: i % 3 === 1 ? '4 / 3' : '3 / 4', sizes: '(min-width: 900px) 34vw, 80vw' })}</div>`).join('')}
 </div></div>
 </section>
@@ -119,7 +129,7 @@ ${tb('p', 'Au fil des années, nous avons eu le plaisir d’accompagner des cabi
 <div class="marquee" aria-hidden="true"><div class="marquee__in">${[0, 1].map(() => `<div class="marquee__row">${allRefs.slice(0, 18).map(n => `<span>${n}</span>`).join('<i></i>')}<i></i></div>`).join('')}</div></div>
 <div class="marquee marquee--rev" aria-hidden="true"><div class="marquee__in">${[0, 1].map(() => `<div class="marquee__row">${allRefs.slice(18).map(n => `<span>${n}</span>`).join('<i></i>')}<i></i></div>`).join('')}</div></div>
 <p class="sr-only">${t('Références : ', 'Clients: ')}${allRefs.join(', ')}.</p>
-<div class="wrap" style="margin-top:clamp(36px,5vw,64px)">${btn('/references', 'Les 35 références', 'All 35 clients', 'btn--ghost')}</div>
+<div class="wrap" style="margin-top:clamp(36px,5vw,64px)">${btn('/references', 'Toutes les références', 'All our clients', 'btn--ghost')}</div>
 </section>
 
 ${mapSection('map-t')}

@@ -1,5 +1,7 @@
 # Le son, les playlists et les QR codes
 
+> **Mise à jour du 22 novembre 2026** : la cliente a fourni deux playlists Spotify. `/playlist` affiche « Velvet Hour by l’oeil singulier » (https://open.spotify.com/playlist/5aeasif66fSaWfNABPdNcv) et `/playlistparis` « Paris » (https://open.spotify.com/playlist/0w5fDkNA8cugEcLrWGB8LN). Le lecteur officiel de Spotify n’est chargé qu’après un clic du visiteur (il dépose ses propres cookies, mentionné dans la page Confidentialité) ; un lien « Ouvrir dans Spotify » est toujours visible. Les liens vers l’ancien site Wix et le message « en cours de migration » sont supprimés : **la migration de l’écoute est résolue côté technique**, les chemins des QR codes restent identiques. Les questions de droits ci-dessous concernant Wix Music deviennent sans objet si l’ancien lecteur n’est plus utilisé ; restent à confirmer : l’usage d’une playlist publique Spotify sur un site commercial (le lecteur intégré est l’outil officiel proposé par Spotify), les crédits de la page Velvet Hour et l’accord de Dean Dorat pour l’illustration.
+
 Note de travail, novembre 2026. Ce document sépare **ce qui a été vérifié techniquement** de **ce qui reste à confirmer** (droits, migration). Ce n’est pas un avis juridique.
 
 ## 1. Les deux QR codes déjà distribués

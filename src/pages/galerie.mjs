@@ -1,5 +1,5 @@
 // Galerie / Réalisations : rubrique 12. Aucune légende inventée : seul le contenu visible est décrit.
-import { t, tb, label, btn, pic, photosBy, lbAttrs, rsvpBand, nextPage, attr } from '../site.mjs';
+import { t, tb, label, btn, pic, photosBy, lbAttrs, rsvpBand, nextPage, attr, photoCredits } from '../site.mjs';
 
 const CATS = [['tout', 'Tout', 'All'], ['lieux', 'Lieux', 'Venues'], ['tables', 'Tables & saveurs', 'Tables & food'], ['musique', 'Musique', 'Music'], ['scene', 'Scène & lumière', 'Stage & light'], ['details', 'Détails', 'Details']];
 // ordre éditorial : alterne lieux, tables, musique et détails
@@ -31,6 +31,7 @@ ${CATS.map(([k, fr, en], i) => `<button type="button" class="filter" data-filter
 <ul class="masonry" data-filter-grid="gal">
 ${items.map(p => `<li class="m-item${p.small ? ' m-item--small' : ''}" data-cat="${p.cat}"><button type="button" class="m-btn" ${lbAttrs(p.id, 'gal')} data-cursor="view" aria-label="${attr('Agrandir : ' + p.fr)}" data-aria-en="${attr('Enlarge: ' + p.en)}"><figure class="ph" data-reveal style="aspect-ratio:${p.gen.w} / ${p.gen.h}">${pic(p.id, { sizes: p.small ? '(min-width: 1100px) 22vw, (min-width: 700px) 30vw, 46vw' : '(min-width: 1100px) 24vw, (min-width: 700px) 32vw, 48vw' })}</figure></button></li>`).join('')}
 </ul>
+${photoCredits()}
 </div></section>
 ${rsvpBand()}
 ${nextPage('agence', 'L’agence', 'The agency', 'portrait-elena')}`

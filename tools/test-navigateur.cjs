@@ -99,10 +99,7 @@ const ok = (c, m) => { if (c) { oks++; console.log('ok    ' + m); } else { fails
     ok(await p.$eval('html', h => h.dataset.calm) === '1', 'prefers-reduced-motion active le mode calme');
     ok(!(await p.$('.loader')), 'pas d’enveloppe animée en mode calme');
     ok(await p.$eval('[data-hs]', e => e.classList.contains('is-native')), 'galerie horizontale non épinglée en mode calme');
-    await p.goto(BASE + '/design-graphique', { waitUntil: 'networkidle' });
-    ok(await p.$eval('[data-flipbook-play]', b => b.hidden), 'animation de l’invitation remplacée par les étapes statiques');
-    await p.click('[data-flipbook-go="2"]');
-    ok(await p.$eval('[data-flipbook-f="2"]', f => f.classList.contains('is-on')), 'étape « Ouverte » accessible au clic');
+    ok(await p.$eval('.ftr__calm', b => b.getAttribute('aria-pressed')) === 'true', 'bouton « Réduire les animations » du pied de page à l’état actif');
     await p.context().close();
   }
 
@@ -111,7 +108,7 @@ const ok = (c, m) => { if (c) { oks++; console.log('ok    ' + m); } else { fails
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 860 } });
     const p = await ctx.newPage();
     await p.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
-    ok(!!(await p.$('.loader .seal')), 'enveloppe et cachet présents au premier passage');
+    ok(!!(await p.$('.loader .seal img[src*="monogramme"]')) && !(await p.$('.seal__half')), 'enveloppe au cachet entier (monogramme du logo) au premier passage');
     await p.waitForTimeout(4200);
     ok(!(await p.$('.loader')), 'enveloppe ouverte puis retirée');
     await p.evaluate(() => document.querySelector('[data-map]').scrollIntoView());
@@ -126,6 +123,22 @@ const ok = (c, m) => { if (c) { oks++; console.log('ok    ' + m); } else { fails
     const [hp, hl] = clocks.map(([, v]) => +v.slice(0, 2));
     ok((hp - hl + 24) % 24 === 1, 'une heure de décalage Paris / Londres');
     await ctx.close();
+  }
+
+  // 5 bis. Galerie de l'accueil : flèches et clavier, sans défilement détourné
+  {
+    const p = await newPage();
+    await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+    await p.waitForTimeout(3500);
+    await p.evaluate(() => document.querySelector('[data-hs]').scrollIntoView({ block: 'center' }));
+    await p.waitForTimeout(500);
+    ok(await p.$eval('[data-hs-prev]', b => b.disabled) && (await p.textContent('[data-hs-count]')).startsWith('1 /'), 'galerie : début, flèche précédente inactive');
+    await p.click('[data-hs-next]'); await p.waitForTimeout(900);
+    ok((await p.textContent('[data-hs-count]')).startsWith('2 /'), 'galerie : flèche suivante');
+    await p.focus('[data-hs]'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(900);
+    ok((await p.textContent('[data-hs-count]')).startsWith('3 /'), 'galerie : flèche du clavier');
+    ok(!(await p.$('.pin-spacer')), 'galerie non épinglée (pas de défilement détourné)');
+    await p.context().close();
   }
 
   // 6. Visionneuse et filtres
@@ -145,11 +158,15 @@ const ok = (c, m) => { if (c) { oks++; console.log('ok    ' + m); } else { fails
   }
 
   // 7. Routes des QR codes et langue en paramètre
-  for (const [path, n] of [['/playlist', 12], ['/playlistparis', 22]]) {
+  for (const [path, id] of [['/playlist', '5aeasif66fSaWfNABPdNcv'], ['/playlistparis', '0w5fDkNA8cugEcLrWGB8LN']]) {
     const p = await newPage();
+    await p.route('https://open.spotify.com/**', r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>lecteur simulé pour le test</p>' }));
     const r = await p.goto(BASE + path, { waitUntil: 'networkidle' });
-    ok(r.status() === 200 && await p.$$eval('.tracks li', x => x.length) === n, `${path} : page dédiée, ${n} titres`);
-    ok(await p.getAttribute('[data-preview-only] a', 'href') === 'https://www.loeilsingulier.com' + path, `${path} : lien provisoire vers la sélection correspondante`);
+    ok(r.status() === 200 && !(await p.$('iframe')) && !p.__external.length, `${path} : page dédiée, aucun appel à Spotify avant le clic`);
+    ok(await p.getAttribute('[data-listen] a.link-arrow', 'href') === 'https://open.spotify.com/playlist/' + id, `${path} : lien direct vers la bonne playlist Spotify`);
+    await p.click('[data-spotify-load]');
+    const src = await p.getAttribute('.spotify iframe', 'src');
+    ok(src && src.startsWith('https://open.spotify.com/embed/playlist/' + id) && !/autoplay/.test(await p.getAttribute('.spotify iframe', 'allow')), `${path} : lecteur officiel chargé au clic, sans lecture automatique`);
     await p.context().close();
   }
   {

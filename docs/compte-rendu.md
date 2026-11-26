@@ -133,3 +133,37 @@ Le changement d’heure est géré par `Intl` avec les fuseaux `Europe/Paris` et
 6. **Journal** : aucun article fourni ; la page affiche un état vide. Mode d’emploi : `content/journal/LISEZMOI.md`. Le modèle `modele-brouillon.md` n’est jamais publié.
 7. **Mentions légales** : forme juridique, immatriculation, directeur de la publication, durée de conservation à compléter.
 8. Aucun changement de domaine, de DNS ni du site Wix n’a été fait.
+
+---
+
+## 9. Second tour : retours du 22 novembre 2026
+
+| Retour d’Eléna | Fait |
+|---|---|
+| Cachet qui ne se brise pas, monogramme du logo | Le cachet est désormais le monogramme fourni (`MonogrammeOS.png`, identique à la pièce jointe du 22 novembre) sur un disque de papier ; il se soulève et s’efface, puis l’enveloppe s’ouvre. L’enveloppe de confirmation du formulaire porte aussi le monogramme |
+| Retirer l’œil de l’Accueil | Retiré du premier écran |
+| Photo « Notre philosophie » dans un cercle | La photo de la section « Notre signature » (salon aux lanternes rouges, en forme d’œil jusqu’ici) est présentée dans un cercle |
+| Rouge du logo #BD0B1C | Seul rouge du site (textes, boutons, points, bandeau R.S.V.P., point du logo vectorisé). Contraste sur crème et crème sur rouge : 5,5:1 |
+| Réduire « Le sens du détail… », « Historien d’art », « Scénographe » | Titre d’accueil réduit (≈ 5,2 rem au maximum au lieu de 8,2) ; liste des talents réduite |
+| Éviter l’italique | Aucune italique dans le site (titres, citations, menu, pied de page, chiffres) ; seul le logo, dessiné, en garde |
+| Accueil : photo de la BNF en premier | `BNF-5010.jpg` en ouverture (format paysage). Définition 1181 px : nette à l’écran, un peu douce sur écran haute densité |
+| Une seule photo pour « L’art de recevoir » | Photo des cocktails retirée |
+| Aligner « Nous aimons les belles choses… » sur le trait du bas | Colonnes alignées par le bas : le texte finit au niveau du dernier filet de la liste |
+| Galerie : navigation plus intuitive | La galerie de l’Accueil n’est plus pilotée par la molette (épinglage supprimé) : flèches précédente / suivante avec compteur, glisser à la souris, balayage au doigt, flèches du clavier |
+| Événementiel : photo de Toulouse | `Toulouse.jpg` en ouverture, carrée, affichée à 520 px au plus (définition 720 px) |
+| À propos : sans photos ni numéros, textes resserrés | Biographie en une colonne de 760 px, sans images ni numéros romains ; portrait conservé |
+| Notre rôle : retirer les boutons | Retirés |
+| Design graphique : retirer le bandeau « Invitation découpe » | Retiré (la carte en découpe laser reste dans les réalisations) |
+| Références : « Autres secteurs », sans le chiffre 35 | Fait (onglets sans compteurs, bouton de l’Accueil « Toutes les références ») |
+| Supprimer les boutons « Copier » | Supprimés partout |
+| Le son : playlists Spotify | `/playlist` → « Velvet Hour by l’oeil singulier », `/playlistparis` → « Paris ». Lecteur officiel Spotify chargé seulement au clic (aucun appel à Spotify avant, pas de lecture automatique) et lien « Ouvrir dans Spotify ». Les liens vers l’ancien site sont supprimés |
+| Chiffres clés : 800 événements, 30 ans | Bandeau « 800+ événements · 30 ans d’expérience » sous l’introduction de l’Accueil, repris sur L’agence après la biographie |
+| Crédits photographiques | Phrase de remerciement et « Dean Dorat, Olivier Seignette et David Lefranc » en bas de la Galerie et dans les mentions légales |
+| Contact : horloges alignées, adresses dessous | Paris et London côte à côte, heure puis adresse sur deux lignes (« 1 passage Rauch / 75011 Paris », « 264 Gloucester Terrace / London W2 6HU ») ; les adresses en double dans la colonne de droite sont retirées |
+| « À quoi sert le bouton Calme ? » | Il coupe les animations (défilement fluide, ouverture, révélations) pour les personnes sensibles au mouvement. Il est activé automatiquement quand l’ordinateur ou le téléphone le demande. Il a été retiré de l’en-tête et devient un lien discret « Réduire les animations » dans le pied de page |
+
+**À valider ou à fournir après ce tour**
+- **Nouvelle sélection de photos** (WeTransfer du 22 novembre) : le lien n’est pas accessible depuis ce poste. Les photos retirées ou ajoutées ne sont donc pas encore prises en compte ; il faut déposer les fichiers dans un emplacement accessible.
+- **Velvet Hour** : on suppose que cette playlist remplace la sélection festive de la carte « Square print » (même QR code `/playlist`). Les crédits de cette page (mix de Patrick Clark, illustration de Dean Dorat) et son texte d’introduction sont conservés : à confirmer. Les listes de titres codées en dur ont été retirées (le lecteur Spotify affiche la liste à jour) ; les anciennes listes restent dans l’historique Git.
+- **Traductions anglaises ajoutées** : phrase de remerciement aux photographes (« We warmly thank the photographers whose eye and talent bring the world of l’oeil singulier to life. »), « events » / « years of experience ».
+- Le bilan de ce tour : `node tools/verifier.mjs` 1 448 contrôles réussis, `node tools/test-navigateur.cjs` 51 tests réussis, captures 1440 et 390 px des pages modifiées examinées.

@@ -2,9 +2,6 @@
 import { t, tb, paras, label, btn, pic, photosBy, lbAttrs, frameSrc, rsvpBand, nextPage, attr } from '../site.mjs';
 
 const works = photosBy('design').filter(p => !p.gen.frames && p.id !== 'papeterie'); // la papeterie ouvre déjà la page
-const gif = frameSrc('decoupe-laser-gif', 1);
-const frames = [1, 2, 3].map(k => frameSrc('decoupe-laser-gif', k));
-const stepFr = ['Fermée', 'À demi ouverte', 'Ouverte'], stepEn = ['Closed', 'Half open', 'Open'];
 
 export default {
   slug: 'design-graphique',
@@ -21,19 +18,6 @@ ${paras(['Une invitation que l’on a envie d’ouvrir. Un papier dont on appré
 <div class="pgh__media"><figure class="ph ph--contain dg-hero" style="aspect-ratio:1280 / 832">${pic('papeterie', { sizes: '(min-width: 900px) 46vw, 100vw', eager: true })}</figure></div>
 </div></section>
 
-<section class="sec s-ink flip-sec" aria-labelledby="fl-t"><div class="wrap flip-grid">
-<div class="flip-txt">
-${label('Papier & découpe', 'Paper & cut')}
-<h2 class="h3" id="fl-t">${t('Invitation en découpe laser : l’ouverture en trois temps', 'Laser-cut invitation: opening in three steps')}</h2>
-<div class="flip-ctrl" role="group" aria-label="Étapes de l’ouverture" data-aria-en="Opening steps">
-${[0, 1, 2].map(k => `<button type="button" class="flip-dot" data-flipbook-go="${k}" aria-pressed="${k === 0}">${t(stepFr[k], stepEn[k])}</button>`).join('')}
-<button type="button" class="tool flip-play" data-flipbook-play aria-pressed="false">${t('Animer', 'Play')}</button>
-</div>
-</div>
-<div class="flipbook" data-flipbook style="aspect-ratio:${gif.w} / ${gif.h}">
-${frames.map((f, k) => `<picture class="flipbook__f${k === 0 ? ' is-on' : ''}" data-flipbook-f="${k}"><source type="image/avif" srcset="${f.avif}" sizes="(min-width: 900px) 52vw, 100vw"><img src="${f.src}" srcset="${f.webp}" sizes="(min-width: 900px) 52vw, 100vw" width="${f.w}" height="${f.h}" alt="${attr('Invitation en découpe laser, ' + stepFr[k].toLowerCase())}" data-alt-en="${attr('Laser-cut invitation, ' + stepEn[k].toLowerCase())}" loading="lazy" decoding="async"></picture>`).join('')}
-</div>
-</div></section>
 
 <section class="sec s-paper" id="realisations" aria-labelledby="wk-t"><div class="wrap">
 <div class="works-head">

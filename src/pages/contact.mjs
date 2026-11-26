@@ -74,10 +74,8 @@ ${paras(['Un cocktail, un dîner, une réception ou une idée encore à inventer
 </form>
 <aside class="coords">
 <div class="coord"><h2 class="h4">Eléna Déliot</h2>
-<div class="copy-row"><a class="sel num coord__big" href="tel:${CONTACT.tel}">${CONTACT.telLabel}</a><button class="copy" type="button" data-copy="${CONTACT.tel}">${t('Copier', 'Copy')}</button></div>
-<div class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a><button class="copy" type="button" data-copy="${CONTACT.mail}">${t('Copier', 'Copy')}</button></div></div>
-<div class="coord"><h2 class="h4">Paris</h2><address>1 passage Rauch<br>75011 Paris<br>France</address></div>
-<div class="coord"><h2 class="h4">${t('Londres', 'London')}</h2><address>264 Gloucester Terrace<br>London W2 6HU<br>${t('Royaume-Uni', 'United Kingdom')}</address></div>
+<div class="copy-row"><a class="sel num coord__big" href="tel:${CONTACT.tel}">${CONTACT.telLabel}</a></div>
+<div class="copy-row"><a class="sel" href="mailto:${CONTACT.mail}">${CONTACT.mail}</a></div></div>
 ${fig('verre-fumant', { ratio: '4 / 5', sizes: '(min-width: 920px) 26vw, 92vw', cls: 'coords__ph' })}
 </aside>
 </div></section>

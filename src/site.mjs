@@ -170,6 +170,7 @@ function layoutRaw(pg) {
 <meta property="og:image" content="${ogImg}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#121012">
+<meta name="color-scheme" content="only light">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/brand/favicon-180.png">
 <link rel="preload" href="/assets/fonts/bodoni-display-v2.woff2" as="font" type="font/woff2" crossorigin>

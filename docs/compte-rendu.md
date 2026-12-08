@@ -167,3 +167,10 @@ Le changement d’heure est géré par `Intl` avec les fuseaux `Europe/Paris` et
 - **Velvet Hour** : on suppose que cette playlist remplace la sélection festive de la carte « Square print » (même QR code `/playlist`). Les crédits de cette page (mix de Patrick Clark, illustration de Dean Dorat) et son texte d’introduction sont conservés : à confirmer. Les listes de titres codées en dur ont été retirées (le lecteur Spotify affiche la liste à jour) ; les anciennes listes restent dans l’historique Git.
 - **Traductions anglaises ajoutées** : phrase de remerciement aux photographes (« We warmly thank the photographers whose eye and talent bring the world of l’oeil singulier to life. »), « events » / « years of experience ».
 - Le bilan de ce tour : `node tools/verifier.mjs` 1 448 contrôles réussis, `node tools/test-navigateur.cjs` 51 tests réussis, captures 1440 et 390 px des pages modifiées examinées.
+
+### Rouge qui paraît rose sur certains téléphones (message du 22 novembre, 18 h 49)
+
+- Mesure : dans Chromium (390 px), le rouge est rendu exactement en #BD0B1C (189, 11, 28), y compris avec l’assombrissement forcé activé (`WebContentsForceDark`). Le défaut n’a pas été reproduit.
+- Causes possibles côté téléphone : mode sombre forcé de certains navigateurs (Samsung Internet, Chrome Android avec « thème sombre pour les sites », surcouches Xiaomi), profil d’écran « vif / éclatant », filtre de lumière bleue ou mode lecture.
+- Correctif préventif : le site déclare `color-scheme: only light` (balise meta et CSS), ce qui demande aux navigateurs de ne pas recolorer ses couleurs. À vérifier sur le téléphone concerné.
+- À demander à la cliente : modèle du téléphone, navigateur, et une **capture d’écran** de la page. Si la capture montre le bon rouge, l’écart vient du réglage d’affichage du téléphone ; si elle montre du rose, c’est le navigateur qui recolore la page.

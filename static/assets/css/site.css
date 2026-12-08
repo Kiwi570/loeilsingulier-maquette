@@ -11,7 +11,7 @@
 @font-face { font-family: "OS Hanken"; src: url("../fonts/hanken-grotesk-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 
 :root {
-  color-scheme: light;
+  color-scheme: only light; /* les navigateurs mobiles ne doivent pas recolorer le site (mode sombre forcé) */
   --ink: #121012;          /* encre */
   --ink-2: #1D1A1C;
   --ink-3: #2A2628;

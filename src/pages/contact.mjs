@@ -80,5 +80,5 @@ ${fig('verre-fumant', { ratio: '4 / 5', sizes: '(min-width: 920px) 26vw, 92vw', 
 </aside>
 </div></section>
 ${mapSection('map-c')}
-${nextPage('index', 'Accueil', 'Home', 'table-ambre')}`
+${nextPage('index', 'Accueil', 'Home', 'salle-ville-nuit')}`
 };

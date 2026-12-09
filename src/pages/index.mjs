@@ -2,7 +2,7 @@
 import { t, tb, paras, label, btn, pic, fig, rsvpBand, mapSection, nextPage, arrow } from '../site.mjs';
 import { REFS } from './references.mjs';
 
-const galleryPreview = ['salle-voutee', 'longue-table', 'salon-lanternes', 'pianiste-bleu', 'rotonde-coupole', 'cocktails-fleurs', 'danseuses-lustre', 'salle-ovale'];
+const galleryPreview = ['salle-voutee', 'longue-table', 'salon-lanternes', 'pianiste-queue', 'rotonde-coupole', 'trompettistes-escalier', 'nef-escalier-rouge', 'jardin-guirlandes'];
 const allRefs = Object.values(REFS).flat();
 // chiffres clés fournis par la cliente le 22 novembre 2026
 export const keyFigures = (cls = '') => `<div class="wrap"><dl class="figures${cls ? ' ' + cls : ''}">

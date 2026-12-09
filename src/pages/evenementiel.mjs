@@ -10,7 +10,7 @@ export const STEPS = [
   { fr: 'Orchestrer le jour J', en: 'Orchestrate the big day', dfr: 'En coulisses, nous anticipons, coordonnons et ajustons, pour que chaque étape se déroule avec fluidité, même lorsque l’imprévu s’invite.', den: 'Behind the scenes, we anticipate, coordinate and adapt, keeping everything running smoothly even when faced with the unexpected.' },
   { fr: 'Prolonger le souvenir', en: 'Make the memory last', dfr: 'Photographies, vidéos et attentions bien choisies : parce qu’un bel événement mérite de laisser une trace.', den: 'Photography, film and thoughtful finishing touches: because a wonderful occasion deserves to leave a lasting impression.' }
 ];
-const STEP_IMG = ['cocktails-fleurs', 'salle-ovale', 'chef-bols', 'salle-voutee', 'console-scene', 'platine-vinyle'];
+const STEP_IMG = ['service-champagne-salon', 'salle-ovale', 'chef-bols', 'salle-voutee', 'plan-au-sol', 'geste-artisan'];
 
 // Talents (bouton « Talents » du document) : libellés non interactifs, aucun contenu n'existe derrière.
 // Intitulés anglais : ajouts éditoriaux.

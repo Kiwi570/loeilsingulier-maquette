@@ -15,28 +15,12 @@
       "en": "Black-and-white portrait of Eléna Déliot smiling at her desk"
     },
     {
-      "id": "musiciens-jardin",
-      "src": "Event/0626-06605.jpg",
-      "cat": "musique",
-      "focal": "50% 55%",
-      "fr": "Musiciens jouant en plein air sous les arbres",
-      "en": "Musicians playing outdoors beneath the trees"
-    },
-    {
       "id": "cocktails-fleurs",
       "src": "Event/0626-06704.jpg",
       "cat": "tables",
       "focal": "50% 60%",
       "fr": "Deux cocktails sur une table fleurie",
       "en": "Two cocktails on a flower-decked table"
-    },
-    {
-      "id": "couloir-blanc",
-      "src": "Event/0626-06782.jpg",
-      "cat": "details",
-      "focal": "50% 50%",
-      "fr": "Silhouette en robe blanche au bout d’un couloir blanc",
-      "en": "A figure in a white dress at the end of a white corridor"
     },
     {
       "id": "chef-bols",
@@ -95,14 +79,6 @@
       "en": "A chef serving from behind an ice buffet"
     },
     {
-      "id": "facade-projection",
-      "src": "Event/6327a82d-7b2f-4545-a904-d3899cfad68b.jpg",
-      "cat": "scene",
-      "focal": "50% 50%",
-      "fr": "Façade illuminée par une projection colorée et reflétée dans l’eau",
-      "en": "A façade lit by a colourful projection and reflected in the water"
-    },
-    {
       "id": "coupole-damier",
       "src": "Event/6D6B56EB-C3DF-4161-87C0-530FB083654A_1_201_a.heic",
       "cat": "lieux",
@@ -115,14 +91,6 @@
       ],
       "fr": "Coupole baroque au-dessus d’un sol en damier",
       "en": "A baroque dome above a chequered floor"
-    },
-    {
-      "id": "atrium-vert",
-      "src": "Event/Atrium événementiel baigné de vert.png",
-      "cat": "lieux",
-      "focal": "50% 50%",
-      "fr": "Atrium baigné de lumière verte, vu d’en haut",
-      "en": "An atrium bathed in green light, seen from above"
     },
     {
       "id": "salle-ovale",
@@ -149,45 +117,12 @@
       "en": "A long dressed table with flowers and candles"
     },
     {
-      "id": "boule-facettes",
-      "src": "Event/Disco.jpg",
-      "cat": "details",
-      "focal": "50% 50%",
-      "small": true,
-      "fr": "Boule à facettes",
-      "en": "A mirror ball"
-    },
-    {
       "id": "duo-accordeon",
       "src": "Event/Duo musical glamour en fête.png",
       "cat": "musique",
       "focal": "55% 40%",
       "fr": "Chanteuse en boa violet et accordéoniste costumé",
       "en": "A singer in a violet boa and a costumed accordionist"
-    },
-    {
-      "id": "buste-niche",
-      "src": "Event/IMG_0110.JPG",
-      "cat": "details",
-      "focal": "50% 45%",
-      "fr": "Buste de marbre dans une niche",
-      "en": "A marble bust in a niche"
-    },
-    {
-      "id": "console-scene",
-      "src": "Event/IMG_1051.jpeg",
-      "cat": "scene",
-      "focal": "50% 60%",
-      "fr": "Console de mixage sous les projecteurs rouges",
-      "en": "A mixing desk beneath red stage lights"
-    },
-    {
-      "id": "nef-globe",
-      "src": "Event/IMG_1170.jpeg",
-      "cat": "lieux",
-      "focal": "60% 40%",
-      "fr": "Globe terrestre suspendu dans une nef gothique",
-      "en": "A globe suspended in a Gothic nave"
     },
     {
       "id": "statuette-livres",
@@ -228,39 +163,6 @@
       "en": "A salon with red armchairs, turquoise ceramics and red lanterns"
     },
     {
-      "id": "coeurs-facettes",
-      "src": "Event/IMG_4127.jpeg",
-      "cat": "details",
-      "focal": "50% 55%",
-      "fr": "Boules à facettes en forme de cœur",
-      "en": "Heart-shaped mirror balls"
-    },
-    {
-      "id": "lasers",
-      "src": "Event/IMG_5373.jpg",
-      "cat": "scene",
-      "focal": "50% 50%",
-      "fr": "Lasers et écrans pendant un spectacle",
-      "en": "Lasers and screens during a show"
-    },
-    {
-      "id": "chapiteaux",
-      "src": "Event/IMG_5739.jpg",
-      "cat": "lieux",
-      "focal": "50% 50%",
-      "small": true,
-      "fr": "Chapiteaux sculptés et lanternes colorées",
-      "en": "Carved capitals and coloured lanterns"
-    },
-    {
-      "id": "danseuses-lustre",
-      "src": "Event/IMG_5983.jpeg",
-      "cat": "scene",
-      "focal": "50% 50%",
-      "fr": "Danseuses à plumes sous un lustre de cristal",
-      "en": "Feathered dancers beneath a crystal chandelier"
-    },
-    {
       "id": "panneaux-fleuris",
       "src": "Event/IMG_6460.jpg",
       "cat": "details",
@@ -269,45 +171,14 @@
       "en": "Hand-painted signposts in flowering foliage"
     },
     {
-      "id": "faisceaux-bleus",
-      "src": "Event/IMG_6497.jpeg",
-      "cat": "scene",
-      "focal": "50% 50%",
-      "fr": "Faisceaux de lumière au-dessus du public",
-      "en": "Beams of light above an audience"
-    },
-    {
-      "id": "table-ambre",
-      "src": "Event/IMG_7707.jpeg",
-      "cat": "tables",
-      "focal": "45% 55%",
-      "widths": [
-        480,
-        800,
-        1200,
-        1600,
-        2000
-      ],
-      "fr": "Table dressée dans un salon doré baigné de lumière ambrée",
-      "en": "A table laid in a gilded salon bathed in amber light"
-    },
-    {
-      "id": "club-jazz",
-      "src": "Event/IMG_8887.jpeg",
-      "cat": "musique",
-      "focal": "50% 45%",
-      "fr": "Scène de club de jazz sous la lumière bleue et un lustre rouge",
-      "en": "A jazz club stage under blue light and a red chandelier"
-    },
-    {
       "id": "platine-vinyle",
-      "src": "Event/IMG_9526.jpeg",
+      "src": "Event/PHOTO-2026-11-21-17-25-48.jpg",
       "cat": "details",
       "focal": "50% 55%",
       "widths": [
         480,
         960,
-        1440
+        1200
       ],
       "fr": "Platine vinyle en noir et blanc",
       "en": "A turntable in black and white"
@@ -319,22 +190,6 @@
       "focal": "50% 50%",
       "fr": "Bar de flammes et artiste costumé",
       "en": "A flaming bar and a costumed performer"
-    },
-    {
-      "id": "artiste-porte",
-      "src": "Event/LR-8101.jpg",
-      "cat": "scene",
-      "focal": "50% 55%",
-      "fr": "Artiste costumé franchissant une porte éclairée de violet",
-      "en": "A costumed performer stepping through a violet-lit doorway"
-    },
-    {
-      "id": "ailes-lumineuses",
-      "src": "Event/LR-8255.jpg",
-      "cat": "scene",
-      "focal": "50% 45%",
-      "fr": "Artiste aux ailes lumineuses",
-      "en": "A performer with illuminated wings"
     },
     {
       "id": "salle-fauteuils",
@@ -402,20 +257,6 @@
       "en": "A singer before a red curtain beside a piano"
     },
     {
-      "id": "pianiste-bleu",
-      "src": "Event/_LEF8310.jpg",
-      "cat": "musique",
-      "focal": "65% 50%",
-      "widths": [
-        480,
-        960,
-        1440,
-        1920
-      ],
-      "fr": "Pianiste sur scène dans une lumière bleue",
-      "en": "A pianist on stage in blue light"
-    },
-    {
       "id": "rotonde-coupole",
       "src": "Event/bourse.jpg",
       "cat": "lieux",
@@ -476,6 +317,340 @@
       "focal": "50% 40%",
       "fr": "Saxophoniste pendant une soirée",
       "en": "A saxophonist during an evening reception"
+    },
+    {
+      "id": "robe-blanche-perles",
+      "src": "Event/01059.jpg",
+      "cat": "details",
+      "focal": "50% 35%",
+      "fr": "Femme en robe blanche et collier de perles dans la lumière d’une porte",
+      "en": "A woman in a white dress and pearls in the light of a doorway"
+    },
+    {
+      "id": "service-champagne-salon",
+      "src": "Event/01109.jpg",
+      "cat": "tables",
+      "focal": "55% 45%",
+      "fr": "Service de coupes de champagne dans un salon",
+      "en": "Champagne being served in a salon"
+    },
+    {
+      "id": "sac-parlons-art",
+      "src": "Event/01363.jpg",
+      "cat": "details",
+      "focal": "50% 40%",
+      "fr": "Jeune femme portant un sac « Parlons d’art ! »",
+      "en": "A young woman carrying a “Parlons d’art !” bag"
+    },
+    {
+      "id": "bouquet-verriere",
+      "src": "Event/02684.jpg",
+      "cat": "tables",
+      "focal": "50% 55%",
+      "fr": "Bouquet de fleurs blanches sur une table de verre, sous une verrière",
+      "en": "White flowers on a glass table beneath a glass roof"
+    },
+    {
+      "id": "plan-au-sol",
+      "src": "Event/02735.jpg",
+      "cat": "details",
+      "focal": "45% 50%",
+      "fr": "Plan d’implantation déroulé au sol pendant la préparation",
+      "en": "A floor plan laid out during set-up"
+    },
+    {
+      "id": "salle-verriere-installation",
+      "src": "Event/02738.jpg",
+      "cat": "lieux",
+      "focal": "50% 50%",
+      "fr": "Grande salle blanche sous verrière pendant l’installation",
+      "en": "A large white hall beneath a skylight during set-up"
+    },
+    {
+      "id": "arcades-rosace",
+      "src": "Event/02768.jpg",
+      "cat": "lieux",
+      "focal": "50% 40%",
+      "fr": "Arcades et rosace éclairées de rouge et de rose",
+      "en": "Arches and a rose window lit in red and pink"
+    },
+    {
+      "id": "trompettistes-escalier",
+      "src": "Event/02850.jpg",
+      "cat": "musique",
+      "focal": "50% 45%",
+      "fr": "Trompettistes sur un escalier en fer forgé",
+      "en": "Trumpeters on a wrought-iron staircase"
+    },
+    {
+      "id": "chanteuse-plein-air",
+      "src": "Event/0626-06695.jpg",
+      "cat": "musique",
+      "focal": "50% 45%",
+      "fr": "Chanteuse et guitariste en plein air",
+      "en": "A singer and a guitarist outdoors"
+    },
+    {
+      "id": "salon-fauteuils-blancs",
+      "src": "Event/07810.jpg",
+      "cat": "lieux",
+      "focal": "50% 60%",
+      "fr": "Salon aux fauteuils blancs face à une verrière",
+      "en": "A lounge with white armchairs facing a glass façade"
+    },
+    {
+      "id": "voute-etoilee",
+      "src": "Event/112_websize.jpg",
+      "cat": "lieux",
+      "focal": "50% 50%",
+      "fr": "Voûte étoilée vue d’en bas",
+      "en": "A star vault seen from below"
+    },
+    {
+      "id": "jardin-guirlandes",
+      "src": "Event/150623cannes-lions075-dw.jpg",
+      "cat": "lieux",
+      "focal": "50% 50%",
+      "fr": "Jardin illuminé de guirlandes à la nuit tombée",
+      "en": "A garden strung with lights at nightfall"
+    },
+    {
+      "id": "jardin-rouge",
+      "src": "Event/150623cannes-lions188-dw.jpg",
+      "cat": "scene",
+      "focal": "50% 50%",
+      "fr": "Jardin éclairé de rouge, transats et bougies",
+      "en": "A garden lit in red, with deckchairs and candles"
+    },
+    {
+      "id": "geste-artisan",
+      "src": "Event/194_websize.jpg",
+      "cat": "details",
+      "focal": "50% 50%",
+      "fr": "Mains d’artisan maniant un outil de laiton",
+      "en": "A craftsman’s hands working a brass tool"
+    },
+    {
+      "id": "geste-artisan-2",
+      "src": "Event/196_websize.jpg",
+      "cat": "details",
+      "focal": "50% 50%",
+      "fr": "Geste d’artisan, outil de laiton sur cuir",
+      "en": "A craftsman at work, brass tool on leather"
+    },
+    {
+      "id": "platines-dj",
+      "src": "Event/2-2281.jpg",
+      "cat": "musique",
+      "focal": "50% 55%",
+      "fr": "Platines de DJ et ordinateur",
+      "en": "DJ decks and a laptop"
+    },
+    {
+      "id": "nef-escalier-rouge",
+      "src": "Event/2026-01981_websize.jpg",
+      "cat": "lieux",
+      "focal": "50% 45%",
+      "fr": "Grande nef aux arcades éclairées et escalier rouge",
+      "en": "A great nave with lit arches and a red staircase"
+    },
+    {
+      "id": "contrebasse",
+      "src": "Event/2026-08770_websize.jpg",
+      "cat": "musique",
+      "focal": "50% 50%",
+      "fr": "Contrebasse en gros plan",
+      "en": "A double bass in close-up"
+    },
+    {
+      "id": "cour-facade",
+      "src": "Event/2026-08962_websize.jpg",
+      "cat": "lieux",
+      "focal": "50% 55%",
+      "fr": "Cour et façade classique, mange-debout dressés",
+      "en": "A courtyard and classical façade set with high tables"
+    },
+    {
+      "id": "plateau-vins",
+      "src": "Event/2026-09125_websize.jpg",
+      "cat": "tables",
+      "focal": "50% 60%",
+      "fr": "Plateau de verres de vin blanc et rouge",
+      "en": "A tray of white and red wine glasses"
+    },
+    {
+      "id": "entree-tapis-rouge",
+      "src": "Event/225_websize.jpg",
+      "cat": "lieux",
+      "focal": "50% 50%",
+      "fr": "Entrée ornée de vitraux et tapis rouge",
+      "en": "An ornate entrance with stained glass and a red carpet"
+    },
+    {
+      "id": "artiste-lanternes",
+      "src": "Event/402.jpg",
+      "cat": "scene",
+      "focal": "45% 45%",
+      "fr": "Artiste costumée portant des lanternes au milieu des invités",
+      "en": "A costumed performer carrying lanterns among the guests"
+    },
+    {
+      "id": "barman-cocktail",
+      "src": "Event/64_websize.jpg",
+      "cat": "tables",
+      "focal": "50% 35%",
+      "fr": "Barman préparant un cocktail",
+      "en": "A bartender making a cocktail"
+    },
+    {
+      "id": "facettes-arbre",
+      "src": "Event/6899.jpg",
+      "cat": "details",
+      "focal": "50% 40%",
+      "fr": "Boule à facettes suspendue dans un arbre",
+      "en": "A mirror ball hanging in a tree"
+    },
+    {
+      "id": "musicien-contre-jour",
+      "src": "Event/6918.jpg",
+      "cat": "scene",
+      "focal": "55% 45%",
+      "fr": "Musicien en contre-jour sous les projecteurs",
+      "en": "A musician silhouetted under stage lights"
+    },
+    {
+      "id": "concert-faisceaux-verts",
+      "src": "Event/6982.jpg",
+      "cat": "scene",
+      "focal": "50% 50%",
+      "fr": "Concert sous des faisceaux de lumière verte",
+      "en": "A concert beneath beams of green light"
+    },
+    {
+      "id": "flacons-plateau",
+      "src": "Event/6_Mandel_Dior-00920.jpg",
+      "cat": "tables",
+      "focal": "50% 55%",
+      "fr": "Trois flacons de cocktails sur un plateau doré",
+      "en": "Three cocktail bottles on a gilded tray"
+    },
+    {
+      "id": "cartes-velours",
+      "src": "Event/6_Mandel_Dior-00926.jpg",
+      "cat": "details",
+      "focal": "50% 55%",
+      "fr": "Cartes et coffret posés sur une table de velours rouge",
+      "en": "Cards and a small box on a red velvet table"
+    },
+    {
+      "id": "jardin-vu-du-ciel",
+      "src": "Event/6_Mandel_Dior-00939.jpg",
+      "cat": "scene",
+      "focal": "50% 60%",
+      "fr": "Invités dans un jardin, vus d’en haut",
+      "en": "Guests in a garden, seen from above"
+    },
+    {
+      "id": "reception-plein-air",
+      "src": "Event/6_Mandel_Dior-00948.jpg",
+      "cat": "scene",
+      "focal": "50% 55%",
+      "fr": "Réception en plein air à la nuit tombée",
+      "en": "An outdoor reception at nightfall"
+    },
+    {
+      "id": "chanteuse-lumiere-rose",
+      "src": "Event/7024.jpg",
+      "cat": "musique",
+      "focal": "45% 45%",
+      "fr": "Chanteuse sur scène dans la lumière rose",
+      "en": "A singer on stage in pink light"
+    },
+    {
+      "id": "chanteuse-musiciens",
+      "src": "Event/7095.jpg",
+      "cat": "musique",
+      "focal": "45% 45%",
+      "fr": "Chanteuse et musiciens sur scène",
+      "en": "A singer and musicians on stage"
+    },
+    {
+      "id": "costume-globes",
+      "src": "Event/7428.jpg",
+      "cat": "scene",
+      "focal": "45% 45%",
+      "fr": "Artiste au costume orné de globes de verre",
+      "en": "A performer in a costume of glass globes"
+    },
+    {
+      "id": "chanteuse-lumiere-bleue",
+      "src": "Event/7697.jpg",
+      "cat": "musique",
+      "focal": "50% 45%",
+      "fr": "Chanteuse au milieu des invités sous la lumière bleue",
+      "en": "A singer among the guests in blue light"
+    },
+    {
+      "id": "danseurs-rouge",
+      "src": "Event/7730.jpg",
+      "cat": "scene",
+      "focal": "55% 50%",
+      "fr": "Danseurs en rouge sur scène",
+      "en": "Dancers in red on stage"
+    },
+    {
+      "id": "champagne-bibliotheque",
+      "src": "Event/BNF-2783.jpg",
+      "cat": "tables",
+      "focal": "50% 40%",
+      "fr": "Serveur et champagne dans une salle de lecture",
+      "en": "A waiter with champagne in a reading room"
+    },
+    {
+      "id": "bar-toits",
+      "src": "Event/Freget_5_ans_LR-7185.jpg",
+      "cat": "tables",
+      "focal": "50% 50%",
+      "fr": "Bar face aux toits de la ville",
+      "en": "A bar overlooking the rooftops"
+    },
+    {
+      "id": "salle-ville-nuit",
+      "src": "Event/L83C1044.jpg",
+      "cat": "lieux",
+      "focal": "50% 50%",
+      "fr": "Salle sous verrière ouverte sur la ville de nuit",
+      "en": "A glass-roofed room overlooking the city at night",
+      "widths": [
+        480,
+        960,
+        1440,
+        1920
+      ]
+    },
+    {
+      "id": "magicien-carte",
+      "src": "Event/Pause_Parisienne_8th_July-8856.jpg",
+      "cat": "scene",
+      "focal": "45% 40%",
+      "fr": "Magicien présentant une carte à une invitée",
+      "en": "A magician showing a card to a guest"
+    },
+    {
+      "id": "violon-guitare",
+      "src": "Event/artdusourire-5382.jpg",
+      "cat": "musique",
+      "focal": "50% 45%",
+      "fr": "Violoniste et guitariste parmi les invités",
+      "en": "A violinist and a guitarist among the guests"
+    },
+    {
+      "id": "pianiste-queue",
+      "src": "Event/sept_2022-2554.jpg",
+      "cat": "musique",
+      "focal": "50% 45%",
+      "fr": "Pianiste au piano à queue sous la lumière bleue",
+      "en": "A pianist at a grand piano in blue light"
     }
   ],
   "design": [
@@ -487,33 +662,11 @@
       "en": "l’œil singulier stationery"
     },
     {
-      "id": "decoupe-laser-gif",
-      "src": "Graphisme/32_dsc0191.gif",
-      "frames": true,
-      "q": 88,
-      "fr": "Invitation en découpe laser : l’ouverture en trois temps",
-      "en": "Laser-cut invitation: opening in three steps"
-    },
-    {
       "id": "decoupe-laser",
       "src": "Graphisme/invitation.jpg",
       "q": 88,
       "fr": "Invitation en découpe laser, dépliée",
       "en": "Laser-cut invitation, unfolded"
-    },
-    {
-      "id": "spring-party",
-      "src": "Graphisme/Spring Party.jpg",
-      "q": 88,
-      "fr": "Invitation « Spring party »",
-      "en": "“Spring party” invitation"
-    },
-    {
-      "id": "art-du-sourire",
-      "src": "Graphisme/test08_page-0001.jpg",
-      "q": 88,
-      "fr": "Invitation « L’art du sourire »",
-      "en": "“L’art du sourire” invitation"
     },
     {
       "id": "art-du-sourire-flyers",
@@ -542,13 +695,6 @@
       "q": 88,
       "fr": "Carte pliée illustrée d’une verrière",
       "en": "Folded card illustrated with a glass roof"
-    },
-    {
-      "id": "evolution-beyond-digital",
-      "src": "Graphisme/36_dsc2248-copie.jpg",
-      "q": 88,
-      "fr": "Carte « Evolution beyond digital » aux carrés irisés",
-      "en": "“Evolution beyond digital” card with iridescent squares"
     },
     {
       "id": "livre-150",
@@ -592,6 +738,28 @@
       "q": 88,
       "fr": "Carte de vœux 2021 en papier découpé",
       "en": "2021 greetings card in cut paper"
+    },
+    {
+      "id": "art-du-sourire-cartes",
+      "src": "Graphisme/A6 Flyer Postcard Mock-Up-2.jpg",
+      "q": 86,
+      "fr": "« L’art du sourire », cartes A6 (autre vue)",
+      "en": "“L’art du sourire”, A6 cards (another view)"
+    },
+    {
+      "id": "kalvoya",
+      "src": "Graphisme/Screenshot 2026-11-05 at 15.58.08.png",
+      "q": 90,
+      "small": true,
+      "fr": "Visuel « Kalvøya, 23 & 24 August 2013 », œil dessiné",
+      "en": "“Kalvøya, 23 & 24 August 2013” visual with a drawn eye"
+    },
+    {
+      "id": "illustration-disque-rouge",
+      "src": "Graphisme/visuel carte de voeux 2023.jpg",
+      "q": 88,
+      "fr": "Illustration au disque rouge de l’œil singulier, par Dean Dorat",
+      "en": "l’œil singulier red-record illustration by Dean Dorat"
     }
   ],
   "son": [

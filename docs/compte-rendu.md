@@ -174,3 +174,14 @@ Le changement d’heure est géré par `Intl` avec les fuseaux `Europe/Paris` et
 - Causes possibles côté téléphone : mode sombre forcé de certains navigateurs (Samsung Internet, Chrome Android avec « thème sombre pour les sites », surcouches Xiaomi), profil d’écran « vif / éclatant », filtre de lumière bleue ou mode lecture.
 - Correctif préventif : le site déclare `color-scheme: only light` (balise meta et CSS), ce qui demande aux navigateurs de ne pas recolorer ses couleurs. À vérifier sur le téléphone concerné.
 - À demander à la cliente : modèle du téléphone, navigateur, et une **capture d’écran** de la page. Si la capture montre le bon rouge, l’écart vient du réglage d’affichage du téléphone ; si elle montre du rose, c’est le navigateur qui recolore la page.
+
+## 10. Nouvelle sélection photo (WeTransfer du 8 décembre 2026)
+
+92 fichiers reçus : 77 photos d’événements, 14 réalisations graphiques, le portrait.
+
+- **Retirées du site (23)**, conformément à la nouvelle sélection : photos `0626-06605`, `0626-06782`, `6327a82d…`, `Atrium…`, `Disco`, `IMG_0110`, `IMG_1051`, `IMG_1170`, `IMG_4127`, `IMG_5373`, `IMG_5739`, `IMG_5983`, `IMG_6497`, `IMG_7707`, `IMG_8887`, `LR-8101`, `LR-8255`, `_LEF8310` ; réalisations `32_dsc0191.gif`, `36_dsc2248-copie`, `Spring Party`, `test08_page-0001`.
+- **Ajoutées (45)** : 42 photos d’événements (dans la Galerie, 76 photos au total, et pour certaines sur l’Accueil et Événementiel) et 3 réalisations (« L’art du sourire », autre vue ; visuel « Kalvøya » ; illustration au disque rouge de Dean Dorat).
+- La platine vinyle (`IMG_9526`) revient sous le nom `PHOTO-2026-11-21-17-25-48.jpg`, en 1200 × 1600 : même image, conservée sur Le son.
+- Remplacements dans les pages : galerie de l’Accueil (pianiste au piano à queue, trompettistes, grande nef, jardin illuminé), images des six temps (service du champagne, plan au sol, geste d’artisan), image « Page suivante » du Contact et image de partage (BNF).
+- Textes alternatifs FR / EN : description de ce qui est visible uniquement. Les noms de fichiers évoquant des lieux ou des marques (`Cannes Lions`, `Mandel Dior`, `Fréget`, `BNF`…) ne sont pas repris.
+- Contrôles : `node tools/verifier.mjs` 1 606 contrôles réussis ; `node tools/test-navigateur.cjs` 51 tests réussis ; captures 390 et 1440 px de l’Accueil, de la Galerie, d’Événementiel, du Design graphique et du Son sans débordement ni ressource manquante.

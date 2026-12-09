@@ -9,24 +9,7 @@
     1086
    ]
   },
-  "musiciens-jardin": {
-   "w": 1181,
-   "h": 787,
-   "widths": [
-    480,
-    960,
-    1181
-   ]
-  },
   "cocktails-fleurs": {
-   "w": 787,
-   "h": 1181,
-   "widths": [
-    480,
-    787
-   ]
-  },
-  "couloir-blanc": {
    "w": 787,
    "h": 1181,
    "widths": [
@@ -95,15 +78,6 @@
     1181
    ]
   },
-  "facade-projection": {
-   "w": 2016,
-   "h": 1134,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
   "coupole-damier": {
    "w": 3024,
    "h": 4032,
@@ -112,15 +86,6 @@
     960,
     1440,
     1920
-   ]
-  },
-  "atrium-vert": {
-   "w": 1537,
-   "h": 1023,
-   "widths": [
-    480,
-    960,
-    1440
    ]
   },
   "salle-ovale": {
@@ -148,43 +113,9 @@
     787
    ]
   },
-  "boule-facettes": {
-   "w": 471,
-   "h": 471,
-   "widths": [
-    471
-   ]
-  },
   "duo-accordeon": {
    "w": 1536,
    "h": 1024,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "buste-niche": {
-   "w": 3024,
-   "h": 4032,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "console-scene": {
-   "w": 3024,
-   "h": 4032,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "nef-globe": {
-   "w": 3024,
-   "h": 4032,
    "widths": [
     480,
     960,
@@ -228,41 +159,6 @@
     1920
    ]
   },
-  "coeurs-facettes": {
-   "w": 3024,
-   "h": 4032,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "lasers": {
-   "w": 3018,
-   "h": 3018,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "chapiteaux": {
-   "w": 640,
-   "h": 640,
-   "widths": [
-    480,
-    640
-   ]
-  },
-  "danseuses-lustre": {
-   "w": 2047,
-   "h": 4029,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
   "panneaux-fleuris": {
    "w": 3024,
    "h": 3024,
@@ -272,42 +168,13 @@
     1440
    ]
   },
-  "faisceaux-bleus": {
-   "w": 4032,
-   "h": 3024,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
-  "table-ambre": {
-   "w": 3024,
-   "h": 4032,
-   "widths": [
-    480,
-    800,
-    1200,
-    1600,
-    2000
-   ]
-  },
-  "club-jazz": {
-   "w": 3024,
-   "h": 4032,
-   "widths": [
-    480,
-    960,
-    1440
-   ]
-  },
   "platine-vinyle": {
-   "w": 3024,
-   "h": 4032,
+   "w": 1200,
+   "h": 1600,
    "widths": [
     480,
     960,
-    1440
+    1200
    ]
   },
   "bar-flammes": {
@@ -317,22 +184,6 @@
     480,
     960,
     1181
-   ]
-  },
-  "artiste-porte": {
-   "w": 787,
-   "h": 1181,
-   "widths": [
-    480,
-    787
-   ]
-  },
-  "ailes-lumineuses": {
-   "w": 787,
-   "h": 1181,
-   "widths": [
-    480,
-    787
    ]
   },
   "salle-fauteuils": {
@@ -405,16 +256,6 @@
     1024
    ]
   },
-  "pianiste-bleu": {
-   "w": 4750,
-   "h": 2949,
-   "widths": [
-    480,
-    960,
-    1440,
-    1920
-   ]
-  },
   "rotonde-coupole": {
    "w": 1772,
    "h": 1329,
@@ -476,6 +317,360 @@
     960,
     1440
    ]
+  },
+  "robe-blanche-perles": {
+   "w": 886,
+   "h": 1181,
+   "widths": [
+    480,
+    886
+   ]
+  },
+  "service-champagne-salon": {
+   "w": 1181,
+   "h": 886,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "sac-parlons-art": {
+   "w": 886,
+   "h": 1181,
+   "widths": [
+    480,
+    886
+   ]
+  },
+  "bouquet-verriere": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "plan-au-sol": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "salle-verriere-installation": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "arcades-rosace": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "trompettistes-escalier": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "chanteuse-plein-air": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "salon-fauteuils-blancs": {
+   "w": 886,
+   "h": 1181,
+   "widths": [
+    480,
+    886
+   ]
+  },
+  "voute-etoilee": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "jardin-guirlandes": {
+   "w": 1200,
+   "h": 800,
+   "widths": [
+    480,
+    960,
+    1200
+   ]
+  },
+  "jardin-rouge": {
+   "w": 1200,
+   "h": 800,
+   "widths": [
+    480,
+    960,
+    1200
+   ]
+  },
+  "geste-artisan": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "geste-artisan-2": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "platines-dj": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "nef-escalier-rouge": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "contrebasse": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "cour-facade": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "plateau-vins": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "entree-tapis-rouge": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "artiste-lanternes": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "barman-cocktail": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "facettes-arbre": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "musicien-contre-jour": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "concert-faisceaux-verts": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "flacons-plateau": {
+   "w": 1181,
+   "h": 886,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "cartes-velours": {
+   "w": 1181,
+   "h": 886,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "jardin-vu-du-ciel": {
+   "w": 886,
+   "h": 1181,
+   "widths": [
+    480,
+    886
+   ]
+  },
+  "reception-plein-air": {
+   "w": 1181,
+   "h": 886,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "chanteuse-lumiere-rose": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "chanteuse-musiciens": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "costume-globes": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "chanteuse-lumiere-bleue": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "danseurs-rouge": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "champagne-bibliotheque": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "bar-toits": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "salle-ville-nuit": {
+   "w": 2362,
+   "h": 1575,
+   "widths": [
+    480,
+    960,
+    1440,
+    1920
+   ]
+  },
+  "magicien-carte": {
+   "w": 787,
+   "h": 1181,
+   "widths": [
+    480,
+    787
+   ]
+  },
+  "violon-guitare": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
+  },
+  "pianiste-queue": {
+   "w": 1181,
+   "h": 787,
+   "widths": [
+    480,
+    960,
+    1181
+   ]
   }
  },
  "design": {
@@ -488,38 +683,12 @@
     1280
    ]
   },
-  "decoupe-laser-gif": {
-   "w": 753,
-   "h": 500,
-   "widths": [
-    480,
-    753
-   ],
-   "frames": 3
-  },
   "decoupe-laser": {
    "w": 753,
    "h": 500,
    "widths": [
     480,
     753
-   ]
-  },
-  "spring-party": {
-   "w": 1181,
-   "h": 881,
-   "widths": [
-    480,
-    960,
-    1181
-   ]
-  },
-  "art-du-sourire": {
-   "w": 875,
-   "h": 1241,
-   "widths": [
-    480,
-    875
    ]
   },
   "art-du-sourire-flyers": {
@@ -549,14 +718,6 @@
    ]
   },
   "carte-verriere": {
-   "w": 754,
-   "h": 500,
-   "widths": [
-    480,
-    754
-   ]
-  },
-  "evolution-beyond-digital": {
    "w": 754,
    "h": 500,
    "widths": [
@@ -611,6 +772,32 @@
    "widths": [
     480,
     874
+   ]
+  },
+  "art-du-sourire-cartes": {
+   "w": 1866,
+   "h": 1379,
+   "widths": [
+    480,
+    960,
+    1440
+   ]
+  },
+  "kalvoya": {
+   "w": 501,
+   "h": 753,
+   "widths": [
+    480,
+    501
+   ]
+  },
+  "illustration-disque-rouge": {
+   "w": 1080,
+   "h": 1080,
+   "widths": [
+    480,
+    960,
+    1080
    ]
   }
  }
